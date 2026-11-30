@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Do You Love Me?</title>
+    <link rel="stylesheet" href="style.css"
+</head>
+<body>
+    <!-- FIRST SCREEN -->
+    <div class="container" id="first">
+
+        <h1>Do you love me? ❤️</h1>
+
+        <img src="images/photo1.jpeg" alt="Our picture">
+
+        <p>Please choose wisely 🥺</p>
+
+        <button id="yes" onclick="showMoney()">YES ❤️</button>
+
+        <button id="no" onmouseover="runAway(this)"
+                ontouchstart="runAway(this)">
+            NO 💔
+        </button>
+
+    </div>
+
+
+    <!-- SECOND SCREEN -->
+    <div class="container hidden" id="second">
+
+        <h1>YAYYYYY! 🥹❤️</h1>
+
+        <img src="images/photo2.jpeg" alt="Our picture">
+
+        <p>I knew you loved me!</p>
+
+        <h2>Can you give me money? 💸</h2>
+
+        <button id="yes" onclick="moneyYes()">YES 💰</button>
+
+        <button id="no" onmouseover="runAway(this)"
+                ontouchstart="runAway(this)">
+            NO 😭
+        </button>
+
+    </div>
+
+
+    <!-- FINAL SCREEN -->
+    <div class="container hidden" id="third">
+
+        <h1>YAYYYYY! ❤️</h1>
+
+        <img src="images/photo3.jpeg" alt="Our picture">
+
+        <h2>I LOVE YOUUU! 💕</h2>
+
+        <p>I knew you were the right person! 😂</p>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+
+
+</body>
+</html>

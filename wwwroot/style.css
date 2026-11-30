@@ -1,0 +1,218 @@
+﻿
+Phumeza Memela <phumezamemela@gmail.com >
+2:27  PM (0 minutes ago)
+to me
+/* GENERAL WEBSITE DESIGN */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ffc0cb, #ff69b4, #ffe4e1);
+    overflow: hidden;
+}
+
+    /* FLOATING HEARTS BACKGROUND */
+
+    body::before {
+        content: "💕 💗 💖 💕 💗 💖";
+        position: fixed;
+        top: 10%;
+        left: 0;
+        width: 100%;
+        font-size: 30px;
+        opacity: 0.35;
+        text-align: center;
+        animation: float 5s infinite alternate;
+        pointer-events: none;
+    }
+
+@keyframes float {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(40px);
+    }
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    background: white;
+    width: 90%;
+    max-width: 380px;
+    padding: 35px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    position: relative;
+    z-index: 1;
+}
+
+/* HEADINGS */
+
+h1 {
+    color: #ff1493;
+    font-size: 28px;
+}
+
+h2 {
+    color: #ff69b4;
+}
+
+p {
+    color: #777;
+    font-size: 16px;
+}
+
+/* PHOTOS */
+
+img {
+    width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 18px;
+    margin: 15px 0;
+    border: 4px solid #ffc0cb;
+}
+
+/* BUTTONS */
+
+button {
+    padding: 13px 28px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px 5px;
+    transition: 0.3s;
+}
+
+#yes {
+    background: #ff1493;
+    color: white;
+}
+
+    #yes:hover {
+        background: #e60073;
+        transform: scale(1.1);
+    }
+
+#no {
+    background: #eeeeee;
+    color: #555;
+}
+
+/* HIDE SCREENS */
+
+.hidden {
+    display: none;
+}
+/* FLOATING HEART ANIMATIONS */
+
+.floating-heart {
+    position: fixed;
+    bottom: -50px;
+    font-size: 25px;
+    animation: heartFloat 6s linear forwards;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes heartFloat {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* SCREEN TRANSITIONS */
+
+.container {
+    animation: appear 0.8s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* BUTTON ANIMATION */
+
+button {
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+#yes:hover {
+    transform: scale(1.12);
+}
+/* HEART CELEBRATION */
+
+.celebration-heart {
+    position: fixed;
+    font-size: 30px;
+    pointer-events: none;
+    z-index: 1000;
+    animation: heartBurst 1.5s ease-out forwards;
+}
+
+@keyframes heartBurst {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(0.5);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(var(--x), var(--y)) scale(1.8);
+    }
+}
+/* FIREWORKS */
+
+.firework {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 1000;
+    animation: explode 1.5s ease-out forwards;
+}
+
+@keyframes explode {
+    0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(var(--x), var(--y)) scale(0);
+        opacity: 0;
+    }
+}
